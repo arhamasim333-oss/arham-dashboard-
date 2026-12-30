@@ -11,7 +11,7 @@ An interactive Exploratory Data Analysis (EDA) dashboard built with Python, Pand
 | **Course** | Exploratory Data Analysis |
 | **Instructor** | Ali Hassan Sherazi |
 | **Submission Date** | 31 December 2026 |
-| **Live Deployment URL** | *Pending deployment (run locally via instructions below)* |
+| **Live Deployment URL** | https://dashboard-eda-arham.streamlit.app/ |
 
 ---
 
